@@ -1,0 +1,37 @@
+/* theme.css */
+:root {
+    --light-bg: #ffffff;
+    --light-text: #333333;
+  
+    --dark-bg: #1e1e1e;
+    --dark-text: #ffffff;
+  
+    --blue-bg: #007BFF;
+    --blue-text: #ffffff;
+  }
+  
+  .theme-light {
+    background-color: var(--light-bg);
+    color: var(--light-text);
+  }
+  
+  .theme-dark {
+    background-color: var(--dark-bg);
+    color: var(--dark-text);
+  }
+  
+  .theme-blue {
+    background-color: var(--blue-bg);
+    color: var(--blue-text);
+  }
+  
+  header, footer {
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  button {
+    padding: 0.5rem 1rem;
+    margin: 0 0.5rem;
+    cursor: pointer;
+  }
